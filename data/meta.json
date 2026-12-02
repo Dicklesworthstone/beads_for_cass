@@ -1,7 +1,50 @@
 {
-  "version": "1.0.0",
-  "generated_at": "2026-01-25T11:06:01.012204407Z",
-  "issue_count": 3,
-  "dependency_count": 0,
-  "title": "Cass Beads"
+  "authority_hash": "309fd706b84c996ac55529a12a680a45823e4570aa95187c73f60628f71b3c0c",
+  "data_hash": "2ffe2103f7e0ca604c5644fb9d8f55074bc2a236c5591d46980e0757d5bdf4e6",
+  "dependency_count": 3743,
+  "generated_at": "2026-12-02T16:27:13.495584Z",
+  "git_commit": "bdbb3db7eaf016c41ac946b44745023fd1a05fb8",
+  "has_forecast": true,
+  "has_history": true,
+  "has_hybrid_wasm": false,
+  "has_labels": true,
+  "has_suggestions": true,
+  "issue_count": 2521,
+  "output_format": "json",
+  "scope_hash": "5466d451f2135d7606d6ce4651f8ec9178421b416fa75cc8145469101604b93b",
+  "source_authority": {
+    "state": "complete",
+    "claim_safe": true,
+    "readiness": "proven",
+    "loaded": 1,
+    "failed": 0,
+    "disabled": 0,
+    "valid": 2522,
+    "errors": 0,
+    "skipped": 0,
+    "read_errors": 0,
+    "visible": 2521,
+    "tombstones": 1,
+    "warning_count": 0,
+    "sources": [
+      {
+        "source_path": "/Users/jemanuel/projects/coding_agent_session_search/.beads/issues.jsonl",
+        "source_kind": "jsonl_local",
+        "status": "loaded",
+        "data_hash": "ddf11fab8c31b532476305f943568032c8275ddba8e1ca453a2bec29ea386595",
+        "valid": 2522,
+        "errors": 0,
+        "skipped": 0,
+        "read_errors": 0,
+        "visible": 2521,
+        "tombstones": 1,
+        "stale": false,
+        "warning_count": 0
+      }
+    ]
+  },
+  "source_kind": "jsonl_local",
+  "source_path": "/Users/jemanuel/projects/coding_agent_session_search/.beads/issues.jsonl",
+  "title": "Beads for CASS",
+  "version": "v0.29.1"
 }

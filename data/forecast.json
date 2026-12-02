@@ -1,0 +1,587 @@
+{
+  "authority_hash": "309fd706b84c996ac55529a12a680a45823e4570aa95187c73f60628f71b3c0c",
+  "data_hash": "2ffe2103f7e0ca604c5644fb9d8f55074bc2a236c5591d46980e0757d5bdf4e6",
+  "generated_at": "2026-12-02T16:27:27Z",
+  "global_capacity": {
+    "open_count": 224,
+    "total_minutes": 264315,
+    "critical_path_minutes": 9978,
+    "parallelizable_pct": 96.22495885591056,
+    "velocity_minutes_per_day": 87,
+    "days_1_agent": 3038.103448275862,
+    "days_2_agents_min": 1519.051724137931,
+    "days_2_agents_max": 1576.396551724138,
+    "days_4_agents_min": 759.5258620689655,
+    "days_4_agents_max": 845.5431034482758,
+    "critical_path_ids": [
+      "coding_agent_session_search-cass-fsvi-semantic-witness-xbq0b",
+      "coding_agent_session_search-ds7uy.1",
+      "coding_agent_session_search-ds7uy.3",
+      "coding_agent_session_search-ds7uy.4",
+      "coding_agent_session_search-ds7uy.5",
+      "coding_agent_session_search-ds7uy",
+      "coding_agent_session_search-jyfuq"
+    ]
+  },
+  "output_format": "json",
+  "priority_recommendations": [
+    {
+      "issue_id": "coding_agent_session_search-dnj94",
+      "title": "gh509-busyrecovery-never-clears: v0.10.0 cass index fails BusyRecovery on every run after the first; schedule mislabels it as lock contention",
+      "labels": [],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.2920358140894488,
+      "confidence": 0.8999999999999999,
+      "reasoning": [
+        "Blocks 1 other item",
+        "Stale for 30+ days",
+        "aging (61 days)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 1,
+        "transitive_unblocks": 1,
+        "blocked_reduction": 1,
+        "depth_reduction": 0.2,
+        "estimated_days_saved": 0.125,
+        "unblocked_issue_ids": [
+          "coding_agent_session_search-ohe52"
+        ],
+        "parallelization_gain": 0,
+        "explanation": "Completing this directly unblocks 1 item, clears 1 blocked"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-0m49m",
+      "title": "fsqlite-524-cancel-cross-process: pin a frankensqlite release whose busy-retry loops honor cancellation for a cross-process writer (frankensqlite#524)",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2674570470721376,
+      "confidence": 0.8999999999999999,
+      "reasoning": [
+        "Blocks 1 other item",
+        "Stale for 28+ days",
+        "aging (40 days)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 1,
+        "transitive_unblocks": 1,
+        "blocked_reduction": 1,
+        "depth_reduction": 0.2,
+        "estimated_days_saved": 0.125,
+        "unblocked_issue_ids": [
+          "coding_agent_session_search-362yj"
+        ],
+        "parallelization_gain": 0,
+        "explanation": "Completing this directly unblocks 1 item, clears 1 blocked"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-dl6ye",
+      "title": "gh382 qualify native MiniLM producer on macOS ARM64 after v0.8.0 certificate rejection",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.26398936568863773,
+      "confidence": 0.8999999999999999,
+      "reasoning": [
+        "Blocks 1 other item",
+        "Stale for 30+ days",
+        "aging (83 days)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 1,
+        "transitive_unblocks": 1,
+        "blocked_reduction": 1,
+        "depth_reduction": 0.2,
+        "estimated_days_saved": 0.125,
+        "unblocked_issue_ids": [
+          "coding_agent_session_search-gh467-native-attestation-mkx2b"
+        ],
+        "parallelization_gain": 0,
+        "explanation": "Completing this directly unblocks 1 item, clears 1 blocked"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-gh553-torn-jsonl-complete-records-w2nbq",
+      "title": "gh553: A torn JSONL line drops the complete records written after the tear on the same line (pi_agent loses tool results and user turns)",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.22334023178223636,
+      "confidence": 0.8999999999999999,
+      "reasoning": [
+        "Stale for 14+ days",
+        "aging (19 days)",
+        "Risk factors: high activity churn and status indicates potential blockers"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-release-infra-dsr-capacity-ytp3b",
+      "title": "release-infra: restore native dsr build capacity (0/3 hosts healthy: mmini 100% full, trj storage probe failing, wlap unreachable)",
+      "labels": [
+        "infra",
+        "reality-check-2026-11-03",
+        "release"
+      ],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.27872409104918355,
+      "confidence": 0.8,
+      "reasoning": [
+        "aging (29 days)",
+        "Articulation point (disconnects graph)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.2,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-main-lib-reds-8344-kwxai",
+      "title": "main-reds-8344: at origin/main 8344f870, 28 lib and 18 integration tests fail and certified_coverage service tests are intermittent (17 lib reds from c72b890f)",
+      "labels": [
+        "regression",
+        "release",
+        "tests"
+      ],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2626462462773914,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 25+ days",
+        "aging (27 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.3,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-2l1b0.72",
+      "title": "indexer lives at the memory cap: ~15 GB of RSS is outside the governed in-flight bytes (owner archive, 16 GB scope)",
+      "labels": [
+        "ambition",
+        "large-archive",
+        "memory",
+        "owner-archive",
+        "reality-check-2026-09-23"
+      ],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.25862059775691776,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (70 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-2l1b0.46",
+      "title": "gh496 qualify host-safe indexing and durable resume on the 8.4M-message archive shape",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.258446348424548,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 27+ days",
+        "aging (71 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.3,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-55wh0",
+      "title": "Repair candidate library runtime failures found by full RCH release gate",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.25805268499344935,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 28+ days",
+        "aging (77 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.2,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-2l1b0.9",
+      "title": "gh452 reduce cold semantic ownership cost without mistaking ANN lookup for command speed",
+      "labels": [
+        "reality-check-20260904"
+      ],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.25577024425707906,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 25+ days",
+        "aging (89 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.3,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-962e8",
+      "title": "gh458-semantic-maintenance: preserve quality backfill progress across ingest without stale-vector serving",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2551139030995434,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 27+ days",
+        "aging (85 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.2,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-2l1b0.32",
+      "title": "gh452 reuse validated Quill ownership and avoid unrelated reader admission",
+      "labels": [
+        "reality-check-20260904"
+      ],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.25463972848519234,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (89 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.3,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-scohn",
+      "title": "owner archive integrity: C SQLite quick_check on a quiescent copy (2026-09-03 23:10) reports freelist double-reference, doubled child references in conversations (tree 29), and free-space corruption in usage_hourly/sqlite_master/others — needs the engine verdict (fsqlite integrity_check) and a decision before any further writes",
+      "labels": [],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.2543971783924983,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 14+ days",
+        "aging (90 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.2,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-p3gh0",
+      "title": "gh462 reserved lock-byte page conflict blocks 35.7 GB archive open",
+      "labels": [],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.2518161991348552,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (82 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-cass-fleet-resilience-20260608-uojcg.1",
+      "title": "Epic: Canonical derived-asset readiness and archive-risk control",
+      "labels": [
+        "archive-safety",
+        "health",
+        "proof-required",
+        "recovery",
+        "robot-json",
+        "status"
+      ],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.25140951080169466,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (177 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-cass-fleet-resilience-20260608-uojcg.12",
+      "title": "Epic: Comprehensive test scripts and proof logging for resilience rollout",
+      "labels": [
+        "e2e",
+        "logging",
+        "proof",
+        "proof-required",
+        "quality-gate",
+        "robot-json",
+        "testing"
+      ],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.2511995155811302,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (177 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-cass-fleet-resilience-20260608-uojcg.14",
+      "title": "Epic: Storage integrity, legacy DB interop, and concurrency-safe repair",
+      "labels": [
+        "doctor",
+        "e2e",
+        "frankensqlite",
+        "logging",
+        "proof-required",
+        "quality-gate",
+        "recovery",
+        "robot-json",
+        "safety",
+        "storage",
+        "testing"
+      ],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.25109720736393426,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (177 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-cass-fleet-resilience-20260608-uojcg.2.6",
+      "title": "Wire bounded execution budget into view/search/triage/pack/fleet robot surfaces",
+      "labels": [
+        "proof-required",
+        "robot-json",
+        "search",
+        "timeout",
+        "view"
+      ],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.25105070145683456,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (176 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-irqgt",
+      "title": "gh479 incremental index writes 383 MB for one 1615-message conversation",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.24800622190513574,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (77 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.2,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "coding_agent_session_search-kupq4",
+      "title": "Fix frankensqlite readonly open for large WAL archives",
+      "labels": [],
+      "current_priority": 0,
+      "suggested_priority": 3,
+      "impact_score": 0.24783941493969147,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (121 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    }
+  ],
+  "scope_hash": "5466d451f2135d7606d6ce4651f8ec9178421b416fa75cc8145469101604b93b",
+  "source_authority": {
+    "state": "complete",
+    "claim_safe": true,
+    "readiness": "proven",
+    "loaded": 1,
+    "failed": 0,
+    "disabled": 0,
+    "valid": 2522,
+    "errors": 0,
+    "skipped": 0,
+    "read_errors": 0,
+    "visible": 2521,
+    "tombstones": 1,
+    "warning_count": 0,
+    "sources": [
+      {
+        "source_path": "/Users/jemanuel/projects/coding_agent_session_search/.beads/issues.jsonl",
+        "source_kind": "jsonl_local",
+        "status": "loaded",
+        "data_hash": "ddf11fab8c31b532476305f943568032c8275ddba8e1ca453a2bec29ea386595",
+        "valid": 2522,
+        "errors": 0,
+        "skipped": 0,
+        "read_errors": 0,
+        "visible": 2521,
+        "tombstones": 1,
+        "stale": false,
+        "warning_count": 0
+      }
+    ]
+  },
+  "source_kind": "jsonl_local",
+  "source_path": "/Users/jemanuel/projects/coding_agent_session_search/.beads/issues.jsonl",
+  "version": "v0.29.1"
+}

@@ -1,67 +1,125 @@
 {
+  "authority_hash": "309fd706b84c996ac55529a12a680a45823e4570aa95187c73f60628f71b3c0c",
   "counts": {
-    "total": 3,
-    "open": 3,
-    "closed": 0,
-    "blocked": 0,
-    "actionable": 3,
+    "total": 2521,
+    "open": 81,
+    "closed": 2297,
+    "blocked": 40,
+    "actionable": 158,
+    "not_closed": 224,
+    "dependency_blocked": 66,
     "by_status": {
-      "in_progress": 1,
-      "open": 2
+      "blocked": 40,
+      "closed": 2297,
+      "in_progress": 103,
+      "open": 81
     },
     "by_type": {
-      "task": 3
+      "bug": 661,
+      "chore": 1,
+      "docs": 25,
+      "epic": 127,
+      "feature": 198,
+      "question": 3,
+      "task": 1477,
+      "test": 29
     },
     "by_priority": {
-      "1": 1,
-      "2": 1,
-      "3": 1
+      "0": 346,
+      "1": 1102,
+      "2": 866,
+      "3": 202,
+      "4": 5
     }
   },
+  "data_hash": "2ffe2103f7e0ca604c5644fb9d8f55074bc2a236c5591d46980e0757d5bdf4e6",
+  "generated_at": "2026-12-02T16:27:24Z",
   "graph": {
-    "node_count": 3,
-    "edge_count": 0,
-    "density": 0,
+    "node_count": 2521,
+    "edge_count": 2776,
+    "density": 0.000436964419511028,
     "has_cycles": false,
     "phase2_ready": true
   },
-  "velocity": {
-    "closed_last_7_days": 0,
-    "closed_last_30_days": 0,
-    "avg_days_to_close": 0,
-    "weekly": [
+  "output_format": "json",
+  "scope_hash": "5466d451f2135d7606d6ce4651f8ec9178421b416fa75cc8145469101604b93b",
+  "source_authority": {
+    "state": "complete",
+    "claim_safe": true,
+    "readiness": "proven",
+    "loaded": 1,
+    "failed": 0,
+    "disabled": 0,
+    "valid": 2522,
+    "errors": 0,
+    "skipped": 0,
+    "read_errors": 0,
+    "visible": 2521,
+    "tombstones": 1,
+    "warning_count": 0,
+    "sources": [
       {
-        "week_start": "2026-01-19T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2026-01-12T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2026-01-05T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2025-12-29T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2025-12-22T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2025-12-15T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2025-12-08T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2025-12-01T00:00:00Z",
-        "closed": 0
+        "source_path": "/Users/jemanuel/projects/coding_agent_session_search/.beads/issues.jsonl",
+        "source_kind": "jsonl_local",
+        "status": "loaded",
+        "data_hash": "ddf11fab8c31b532476305f943568032c8275ddba8e1ca453a2bec29ea386595",
+        "valid": 2522,
+        "errors": 0,
+        "skipped": 0,
+        "read_errors": 0,
+        "visible": 2521,
+        "tombstones": 1,
+        "stale": false,
+        "warning_count": 0
       }
     ]
-  }
+  },
+  "source_kind": "jsonl_local",
+  "source_path": "/Users/jemanuel/projects/coding_agent_session_search/.beads/issues.jsonl",
+  "staleness": {
+    "stale_count": 189,
+    "stalest_issue_id": "coding_agent_session_search-oh96l",
+    "stalest_issue_days": 208,
+    "threshold_days": 14
+  },
+  "velocity": {
+    "closed_last_7_days": 1,
+    "closed_last_30_days": 2,
+    "avg_days_to_close": 4.820342965271972,
+    "weekly": [
+      {
+        "week_start": "2026-11-30T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-11-23T00:00:00Z",
+        "closed": 1
+      },
+      {
+        "week_start": "2026-11-16T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-11-09T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-11-02T00:00:00Z",
+        "closed": 1
+      },
+      {
+        "week_start": "2026-10-26T00:00:00Z",
+        "closed": 7
+      },
+      {
+        "week_start": "2026-10-19T00:00:00Z",
+        "closed": 99
+      },
+      {
+        "week_start": "2026-10-12T00:00:00Z",
+        "closed": 26
+      }
+    ]
+  },
+  "version": "v0.29.1"
 }

@@ -1,6 +1,119 @@
 {
-  "chunked": false,
-  "chunk_count": 0,
-  "chunk_size": 0,
-  "total_size": 44032
+  "chunked": true,
+  "chunk_count": 22,
+  "chunk_size": 1048576,
+  "total_size": 22559744,
+  "hash": "c3511f8be089c5a1c6fa1c96f40d2235d7f4a17c7b6c10e559e9733737a130f6",
+  "chunks": [
+    {
+      "path": "chunks/00000.bin",
+      "hash": "89bba87019b7ebdb320c9f9e03f4bd6e2c41852fba7cbb763736556b6907bf62",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00001.bin",
+      "hash": "2446ac971021eaddf35055b2ad6c57c8a27b357bfd098bac8a2ffbd2066b7f5e",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00002.bin",
+      "hash": "47196d48851b554c407063a6a04bbb71a6644eb5845eeaa0b1b8c2eb269e7683",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00003.bin",
+      "hash": "faf0b7e257f4d9408e09caab3a56bd6e5e37b9e7c5cb3a1869623eb3951387fd",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00004.bin",
+      "hash": "a51e725f07a00fc6efa4e3449399eafa2100bacc6fbaf97d6409abd4d52dd8a7",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00005.bin",
+      "hash": "3b41061cb6c1ade06c2675a509703b1989f021683f8bad80eb582819c4859964",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00006.bin",
+      "hash": "dfccb2db9f38adcab40541ec6a44697848f6342da5239b0f1857e45c16052383",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00007.bin",
+      "hash": "8cf91f5cbd4aa4177efe7da6f27794ce3dbeef2ccf591b66fd7807f3e7add2bd",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00008.bin",
+      "hash": "546e2d9687ed09535990d9f2d2ddc92ce864e6557153409e4bc16f11eaee9851",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00009.bin",
+      "hash": "1458230efe0f1160ce7dd74c0f0d3697085ddc3d8b5c9e3281d76bb36e264366",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00010.bin",
+      "hash": "e61eb9a70d09b242006ef2b219b86d5ceba3bbf0922ae291f6b1e5853f0e6c53",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00011.bin",
+      "hash": "a87f467c7c3a88d2d861a0fb99f2095105d4a2edfcfa7ae2dc2d9812c9548081",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00012.bin",
+      "hash": "682873c8df3ac3221444ce533b9b587800b31aa779dd06e11d09510dd9ec5f1e",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00013.bin",
+      "hash": "377cd4a074e795f7f02e07a94c602a4f4644aef4d26a34f16f9b022cced493c8",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00014.bin",
+      "hash": "603d03cd4a5fd633d3134381b792d2c1add580e1b6f6fdc2949bfdef5d7015fc",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00015.bin",
+      "hash": "e1b6358f422e362ef21e074a382bfb711be18cb2a3d362f0bc54bea1c559cd85",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00016.bin",
+      "hash": "9465a4bdde9fd632c954c5cb20fe414225478bd549271a31ecaa4ecd949ffb51",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00017.bin",
+      "hash": "c702b99470bb401b033c18a81f97ec8665be9632e0906dd8a3d7abf6e947416a",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00018.bin",
+      "hash": "8799e27bd00ab91190f4a267fc601ab57447808b7acc1e3197d1eaeff7fc8c7d",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00019.bin",
+      "hash": "fb87e8074ac67921413f4c9700a58b2799c914bab0bcde04d2c84c9f2f8103ed",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00020.bin",
+      "hash": "b40d2bb4bd8c0877dfd902734ec0e7b67207589c52599d26c5535ad16eca9ac0",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00021.bin",
+      "hash": "451b7ae857bce6f4cb8183a091bd6faf4aca0f92f40961d3c24cdce2fe10f991",
+      "size": 539648
+    }
+  ]
 }

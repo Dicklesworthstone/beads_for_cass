@@ -2,7 +2,7 @@
 
 All notable changes to **beads_for_cass** are documented here.
 
-This repository hosts a [beads_viewer](https://github.com/Dicklesworthstone/beads_viewer) (`bv`) static dashboard deployed to GitHub Pages for the "Cass Beads" project. It provides an interactive, fully offline-capable issue tracker and dependency-graph visualization for 3 issues.
+This repository hosts a [beads_viewer](https://github.com/Dicklesworthstone/beads_viewer) (`bv`) static dashboard deployed to GitHub Pages for the "Cass Beads" project. It provides an interactive, fully offline-capable issue tracker and dependency-graph visualization.
 
 - **Repository**: <https://github.com/Dicklesworthstone/beads_for_cass>
 - **Live dashboard**: <https://Dicklesworthstone.github.io/beads_for_cass/>
@@ -10,6 +10,10 @@ This repository hosts a [beads_viewer](https://github.com/Dicklesworthstone/bead
 - **No releases or tags have been published.** All history is commit-based.
 
 ---
+
+## 2026-12-02: Republished from CASS's real Beads data
+
+The dashboard previously held three placeholder "Test Issue" entries. It is now exported by `bv --export-pages` (v0.29.1) from the project's own `.beads/issues.jsonl` (2,521 issues), with git history, forecasts, labels and suggestions.
 
 ## 2026-02-21 — Repository Metadata and Licensing
 
